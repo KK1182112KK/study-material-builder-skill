@@ -1,0 +1,7 @@
+interface:
+  display_name: "Study Material Builder"
+  short_description: "Build deep-study Obsidian note packages from papers, lectures, and mixed materials"
+  default_prompt: "Use $study-material-builder to deeply read my paper or lecture materials and turn them into linked Reader and Study Guide notes."
+
+policy:
+  allow_implicit_invocation: true
